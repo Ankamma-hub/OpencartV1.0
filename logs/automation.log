@@ -1,0 +1,45 @@
+2025-12-18 13:21:33 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 13:27:54 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 13:28:07 INFO  TC_01_AccountRegisterationTest:15 - ***** Starting TC_01_AccountRegistrationTest ****
+2025-12-18 13:28:07 DEBUG TC_01_AccountRegisterationTest:16 - This is a debug log message
+2025-12-18 13:28:08 INFO  TC_01_AccountRegisterationTest:25 - Clicked on MyAccount Link.. 
+2025-12-18 13:28:08 INFO  TC_01_AccountRegisterationTest:28 - Clicked on Register Link.. 
+2025-12-18 13:28:09 INFO  TC_01_AccountRegisterationTest:34 - Providing customer details...
+2025-12-18 13:30:33 INFO  TC_01_AccountRegisterationTest:52 - Validating expected message..
+2025-12-18 13:30:34 INFO  TC_01_AccountRegisterationTest:71 - ***** Finished TC_01_AccountRegistrationTest *****
+2025-12-18 13:31:37 INFO  TC_02_LoginTest:15 - ***Started TC_02_LoginTest***
+2025-12-18 13:32:01 INFO  TC_02_LoginTest:43 - ***Finished TC_02_LoginTest***
+2025-12-18 13:38:31 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 14:08:02 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 14:09:15 INFO  TC_01_AccountRegisterationTest:15 - ***** Starting TC_01_AccountRegistrationTest ****
+2025-12-18 14:09:15 DEBUG TC_01_AccountRegisterationTest:16 - This is a debug log message
+2025-12-18 14:09:15 INFO  TC_01_AccountRegisterationTest:25 - Clicked on MyAccount Link.. 
+2025-12-18 14:09:15 INFO  TC_01_AccountRegisterationTest:28 - Clicked on Register Link.. 
+2025-12-18 14:09:16 INFO  TC_01_AccountRegisterationTest:34 - Providing customer details...
+2025-12-18 14:09:28 INFO  TC_01_AccountRegisterationTest:52 - Validating expected message..
+2025-12-18 14:09:28 INFO  TC_01_AccountRegisterationTest:71 - ***** Finished TC_01_AccountRegistrationTest *****
+2025-12-18 14:09:42 INFO  TC_02_LoginTest:15 - ***Started TC_02_LoginTest***
+2025-12-18 14:09:56 INFO  TC_02_LoginTest:43 - ***Finished TC_02_LoginTest***
+2025-12-18 14:56:55 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 15:01:40 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 15:09:21 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 15:10:22 INFO  TC_01_AccountRegisterationTest:15 - ***** Starting TC_01_AccountRegistrationTest ****
+2025-12-18 15:10:22 DEBUG TC_01_AccountRegisterationTest:16 - This is a debug log message
+2025-12-18 15:10:24 INFO  TC_01_AccountRegisterationTest:25 - Clicked on MyAccount Link.. 
+2025-12-18 15:10:25 INFO  TC_01_AccountRegisterationTest:28 - Clicked on Register Link.. 
+2025-12-18 15:10:25 INFO  TC_01_AccountRegisterationTest:34 - Providing customer details...
+2025-12-18 15:10:37 INFO  TC_01_AccountRegisterationTest:52 - Validating expected message..
+2025-12-18 15:10:37 INFO  TC_01_AccountRegisterationTest:71 - ***** Finished TC_01_AccountRegistrationTest *****
+2025-12-18 15:10:55 INFO  TC_02_LoginTest:15 - ***Started TC_02_LoginTest***
+2025-12-18 15:12:36 INFO  TC_02_LoginTest:43 - ***Finished TC_02_LoginTest***
+2025-12-18 15:20:30 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 15:22:46 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Ankammarao\eclipse-workspace\OpencartV1.0\master.xml"
+2025-12-18 15:23:25 INFO  TC_01_AccountRegisterationTest:15 - ***** Starting TC_01_AccountRegistrationTest ****
+2025-12-18 15:23:25 DEBUG TC_01_AccountRegisterationTest:16 - This is a debug log message
+2025-12-18 15:23:26 INFO  TC_01_AccountRegisterationTest:25 - Clicked on MyAccount Link.. 
+2025-12-18 15:23:32 INFO  TC_01_AccountRegisterationTest:28 - Clicked on Register Link.. 
+2025-12-18 15:23:32 INFO  TC_01_AccountRegisterationTest:34 - Providing customer details...
+2025-12-18 15:23:37 INFO  TC_01_AccountRegisterationTest:52 - Validating expected message..
+2025-12-18 15:23:37 INFO  TC_01_AccountRegisterationTest:71 - ***** Finished TC_01_AccountRegistrationTest *****
+2025-12-18 15:24:00 INFO  TC_02_LoginTest:15 - ***Started TC_02_LoginTest***
+2025-12-18 15:24:05 INFO  TC_02_LoginTest:43 - ***Finished TC_02_LoginTest***
